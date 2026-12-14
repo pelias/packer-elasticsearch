@@ -12,7 +12,14 @@ sleep 30
 sudo apt-get update
 sudo DEBIAN_FRONTEND=noninteractive apt-get upgrade -y
 
-sudo apt-get install htop dstat jq awscli nvme-cli git -y
+sudo apt-get install htop dstat jq nvme-cli git -y
+
+# the awscli apt package is no longer available from Ubuntu 24.04
+sudo snap install aws-cli --classic
+
+# prevent needrestart from restarting elasticsearch after unattended library upgrades
+sudo mkdir -p /etc/needrestart/conf.d
+echo "\$nrconf{restart} = 'l';" | sudo tee /etc/needrestart/conf.d/no-restart.conf
 
 echo "elasticsearch soft nofile 128000
 elasticsearch hard nofile 128000

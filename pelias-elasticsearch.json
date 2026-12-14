@@ -1,10 +1,10 @@
 {
   "variables": {
-    "elasticsearch_version": "7.17.9-amd64",
+    "elasticsearch_version": "8.19.25-amd64",
     "aws_access_key": "",
     "aws_secret_key": "",
     "subnet_id": "",
-    "source_ami_name": "ubuntu/images/hvm-ssd/ubuntu-focal-20.04-amd64-server-*",
+    "source_ami_name": "ubuntu/images/hvm-ssd-gp3/ubuntu-resolute-26.04-amd64-server-*",
     "instance_type": "c5.large"
   },
   "builders": [{

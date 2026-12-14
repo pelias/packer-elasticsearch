@@ -30,7 +30,7 @@ To build an ARM image, also set the source AMI and instance type to match:
 ```
 {
   "elasticsearch_version": "8.19.25-arm64",
-  "source_ami_name": "ubuntu/images/hvm-ssd/ubuntu-focal-20.04-arm64-server-*",
+  "source_ami_name": "ubuntu/images/hvm-ssd-gp3/ubuntu-resolute-26.04-arm64-server-*",
   "instance_type": "c6g.large"
 }
 ```

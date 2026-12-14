@@ -17,7 +17,7 @@ fi
 # remove all trailing space
 nvme_link=$( \
   nvme id-ctrl --output binary "${1}" | \
-  cut -c3073-3104 | \
+  cut -b3073-3104 | \
   sed 's/^\/dev\///g'| \
   tr -d '[:space:]' \
 );
